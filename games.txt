@@ -1,0 +1,9 @@
+# PS4 PKG Indirici - oyun listesi
+# Her satira:  Oyun Adi | indirme linki
+# '#' ile baslayan satirlar yok sayilir. Turkce karakter kullanabilirsin.
+# Link dogrudan .pkg dosyasina gitmeli (http veya https).
+
+Bully | https://stor3.mochaprox.li/6-79J3zkybXYnUYzlggBt/%5BSuperPSX%5D-Bully.Remaster-CUSA03507-USA-Game-v1.02-(5.05%2B)-PS4.pkg?token=K9zITkxWCI1MAthuHWFUWEeFuRJgsg2qD7tIbQLScag&expires=1796039605
+The last Of us | https://stor3.mochaprox.li/-1aYUJ4uzFeLFMS8XGECF/%5BSuperPSX.com%5D-The.Last.of.Us.Remastered_CUSA00556_v1.00_OPOISSO893.pkg?token=W9YKvicnJaDxvx0Fuz-uXhi8w8WCCuxofayFWkuwgt8&expires=1796040374
+Poppy Play Time 2 | https://stor12.mochaprox.li/8485b334-bec6-4909-9d8a-0f6f724f15d0/-DHGmw4xBL1io7c4N6JHR/%5BSuperPSX%5D-Poppy.Playtime.Chapter.2.CUSA47693-USA.Game-(9.00%2B)-PS4.pkg?token=rXmkpPPdT_X515CMXQzEop7WZ4owukStcxqgqxNbWtc&expires=1796040704
+Poppy Play Time 3 | https://stor12.mochaprox.li/8485b334-bec6-4909-9d8a-0f6f724f15d0/bQ87v-Lkdn3axTZOkyBum/%5BSuperPSX%5D-Poppy.Playtime.Chapter.3.CUSA48310-USA.Game-(9.00%2B)-PS4.pkg?token=Jssk42i0oiyQAAq9YZxn2kQSHMxAZCFmrWSYzumQDjs&expires=1796040836
