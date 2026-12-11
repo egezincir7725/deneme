@@ -6,6 +6,9 @@
 
 # Link dogrudan .pkg dosyasina gitmeli (http veya https).
 
+1 minacraft Deneme link |
+https://download2391.mediafire.com/boot4anl252g7rgbHKr22io4tqcnYCrqN9cuEIIxRXgnzMp9wSRPdF3NdnLOYIm8dNZli4_CNCmYgsU-amtg11EQZHU5BrKOjwhzBL88HOQNB7l8oFRiFVHto7mt7i47CasVDrKJSOxjTcEGIJ_G8bMplIMoAJhQyEKrirfdOq1g/s7qlqmgkmjqio26/hako-minecraft.v3.43bp-00265.rar
+
 
 A Hat in Time | https://archive.org/download/ps4-fpkg-collection-english-a/A%20Hat%20in%20Time%20-%20[US]%20[EN]%20[1.04].pkg
 
